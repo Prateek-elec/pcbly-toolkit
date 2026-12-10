@@ -81,6 +81,16 @@ PCBly uses published approximations: the IPC-2221 conductor-sizing equation `I =
 
 Found a wrong number, or want another calculator? [Open an issue](https://github.com/Prateek-elec/pcbly-toolkit/issues) or send a pull request.
 
+## More projects
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/matlab-ece-simulations"><img src="https://raw.githubusercontent.com/Prateek-elec/matlab-ece-simulations/main/docs/banner.png" alt="MATLAB ECE simulators"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/matlab-ece-simulations">MATLAB ECE simulators</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/custom-flight-controller-pcb/main/docs/banner.png" alt="STM32F405 flight controller"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb">STM32F405 flight controller</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/usb-c-lipo-charger-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/usb-c-lipo-charger-pcb/main/docs/banner.png" alt="USB-C LiPo charger"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/usb-c-lipo-charger-pcb">USB-C LiPo charger</a></b></sub></td>
+</tr>
+</table>
+
 ## License
 
 [MIT](LICENSE) © Prateek Sarkar
