@@ -77,6 +77,25 @@ PCBly uses published approximations: the IPC-2221 conductor-sizing equation `I =
 - [ ] Packaged `.exe` release for Windows
 - [ ] Unit tests against reference values
 
+## Applications
+
+- Sizing power traces and vias for a given current and temperature rise
+- Quick 50 Ω microstrip width checks
+- High-voltage clearance per IPC-2221B
+
+## FAQ
+
+<details><summary><b>Is it IPC-2152?</b></summary>
+
+It uses IPC-2221 formulas, the classic and widely used set; IPC-2152 gives less conservative results.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **PCB trace width calculator** · **IPC-2221 calculator** · **via current calculator** · **microstrip impedance calculator** · **PCB clearance calculator**.
+
+
 ## Contributing
 
 Found a wrong number, or want another calculator? [Open an issue](https://github.com/Prateek-elec/pcbly-toolkit/issues) or send a pull request.
